@@ -5,9 +5,11 @@ RUN apt-get update
 RUN apt-get upgrade
 RUN apt install -y curl
 RUN apt install -y vim
+RUN apt install -y iputils-ping
 
 RUN apt install -y npm
 RUN npm install -g graphqurl
+RUN apt install -y dnsutils
 
 COPY ./tenants /data/tenants
 RUN chmod -R +x /data/tenants
