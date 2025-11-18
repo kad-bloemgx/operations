@@ -10,6 +10,8 @@ RUN apt install -y iputils-ping
 RUN apt install -y npm
 RUN npm install -g graphqurl
 RUN apt install -y dnsutils
+RUN apt install net-tools
+RUN apt install telnet
 
 COPY ./tenants /data/tenants
 RUN chmod -R +x /data/tenants

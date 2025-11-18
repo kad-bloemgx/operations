@@ -1,0 +1,22 @@
+Aantal nslookup commands
+----
+nslookup -type=ptr 10.128.153.6
+
+
+Server:		10.216.15.10
+Address:	10.216.15.10#53
+
+Non-authoritative answer:
+6.153.128.10.in-addr.arpa	name = dhub01.test.private.kadaster.nl.
+6.153.128.10.in-addr.arpa	name = mutatie.dhub.in.kadaster.nl.
+6.153.128.10.in-addr.arpa	name = lookup.dhub.in.kadaster.nl.
+6.153.128.10.in-addr.arpa	name = bulk.dhub.in.kadaster.nl.
+----
+nslookup -q=cname lookup.dhub.test.private.kadaster.nl
+
+Server:		10.216.15.10
+Address:	10.216.15.10#53
+
+Non-authoritative answer:
+lookup.dhub.test.private.kadaster.nl	canonical name = dhub01.test.private.kadaster.nl.
+----
